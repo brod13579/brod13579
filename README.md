@@ -15,7 +15,7 @@ This was a very short project made as a test of my game design skills through sl
 Proto-Defense:
 <img width="1149" height="730" alt="image" src="https://github.com/user-attachments/assets/5c3d680a-7450-4d58-ae85-a5f43906fd44" /> <img width="1148" height="722" alt="image" src="https://github.com/user-attachments/assets/100011f5-ceaf-413f-b4fe-23f38c08823f" />
 This is a basic tower defense game created to better understand a slightly more complex game genre. 
-You can try it [here!]: https://brod13579.itch.io/proto-defense
+You can try it here! https://brod13579.itch.io/proto-defense
 
 
 
